@@ -1,0 +1,130 @@
+[
+  {
+    "cuisine": "Italian",
+    "title": "Classic Pasta Carbonara",
+    "rating": 4.8,
+    "prep_time": 10,
+    "cook_time": 20,
+    "total_time": 30,
+    "description": "Creamy Italian pasta with eggs, cheese, and pancetta",
+    "nutrients": {
+      "calories": 450,
+      "protein": 15,
+      "carbs": 42,
+      "fat": 22
+    },
+    "serves": "2"
+  },
+  {
+    "cuisine": "Spanish",
+    "title": "Paella Valenciana",
+    "rating": 4.7,
+    "prep_time": 30,
+    "cook_time": 45,
+    "total_time": 75,
+    "description": "Traditional Spanish rice dish with seafood and vegetables",
+    "nutrients": {
+      "calories": 380,
+      "protein": 18,
+      "carbs": 35,
+      "fat": 16
+    },
+    "serves": "4"
+  },
+  {
+    "cuisine": "French",
+    "title": "Beef Bourguignon",
+    "rating": 4.9,
+    "prep_time": 20,
+    "cook_time": 180,
+    "total_time": 200,
+    "description": "Rich beef stew braised in red wine with vegetables",
+    "nutrients": {
+      "calories": 520,
+      "protein": 35,
+      "carbs": 20,
+      "fat": 28
+    },
+    "serves": "6"
+  },
+  {
+    "cuisine": "Thai",
+    "title": "Green Curry with Chicken",
+    "rating": 4.6,
+    "prep_time": 15,
+    "cook_time": 25,
+    "total_time": 40,
+    "description": "Spicy Thai curry with fresh basil and coconut milk",
+    "nutrients": {
+      "calories": 320,
+      "protein": 28,
+      "carbs": 15,
+      "fat": 18
+    },
+    "serves": "3"
+  },
+  {
+    "cuisine": "Japanese",
+    "title": "Sushi Rolls Assortment",
+    "rating": 4.5,
+    "prep_time": 45,
+    "cook_time": 0,
+    "total_time": 45,
+    "description": "Variety of fresh sushi rolls with salmon, tuna, and vegetables",
+    "nutrients": {
+      "calories": 280,
+      "protein": 12,
+      "carbs": 32,
+      "fat": 8
+    },
+    "serves": "2"
+  },
+  {
+    "cuisine": "Mexican",
+    "title": "Chiles Rellenos",
+    "rating": 4.4,
+    "prep_time": 20,
+    "cook_time": 30,
+    "total_time": 50,
+    "description": "Roasted poblano peppers stuffed with cheese and topped with tomato sauce",
+    "nutrients": {
+      "calories": 350,
+      "protein": 14,
+      "carbs": 28,
+      "fat": 20
+    },
+    "serves": "3"
+  },
+  {
+    "cuisine": "Indian",
+    "title": "Butter Chicken",
+    "rating": 4.7,
+    "prep_time": 30,
+    "cook_time": 35,
+    "total_time": 65,
+    "description": "Tender chicken in creamy tomato curry with Indian spices",
+    "nutrients": {
+      "calories": 420,
+      "protein": 32,
+      "carbs": 18,
+      "fat": 26
+    },
+    "serves": "4"
+  },
+  {
+    "cuisine": "Greek",
+    "title": "Moussaka",
+    "rating": 4.6,
+    "prep_time": 40,
+    "cook_time": 60,
+    "total_time": 100,
+    "description": "Layered eggplant, meat sauce, and b\u00e9chamel cream",
+    "nutrients": {
+      "calories": 480,
+      "protein": 25,
+      "carbs": 32,
+      "fat": 28
+    },
+    "serves": "6"
+  }
+]
